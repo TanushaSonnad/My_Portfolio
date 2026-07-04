@@ -24,10 +24,10 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
       }
     }
     return {
-      "wellness-journal": "https://github.com/coral-xyz/backpack.git",
-      "ingredient-scanner": "https://github.com/tanusonnad/ingredient-scanner",
+      "wellness-journal": "https://github.com/rakshitabh/Dheeverse.git",
+      "ingredient-scanner": "https://github.com/RamyaDR2005/Ingredients_ScannerWebapp.git",
       "pizza-delivery": "https://github.com/tanusonnad/pizza-delivery",
-      "insignia-website": "https://github.com/tanusonnad/insignia-fest-site",
+      "insignia-website": "https://github.com/TanushaSonnad/Insignia_next.git",
     };
   });
 
@@ -47,7 +47,7 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
       description: "An AI-powered digital journal that utilizes Natural Language Processing (NLP) and sentiment analysis to detect emotional tones in user entries. Provides personalized mental wellness feedback, mood trends, and actionable stress-relief exercises.",
       tags: ["react.js", "node.js"],
       image: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=600&h=450",
-      github: "https://github.com/tanusonnad/wellness-journal",
+      github: "https://github.com/rakshitabh/Dheeverse.git",
     },
     {
       id: "ingredient-scanner",
@@ -55,7 +55,7 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
       description: "A health-tech tool designed to decode complex chemical labels. Built a Python-based scanner that identifies risky ingredients, artificial additives, and potential allergens, displaying an instant toxicity risk matrix.",
       tags: ["Git", "HTML", "CSS"],
       image: "https://images.unsplash.com/photo-1511125609013-149f13149a8c?auto=format&fit=crop&q=80&w=600&h=450",
-      github: "https://github.com/tanusonnad/ingredient-scanner",
+      github: "https://github.com/RamyaDR2005/Ingredients_ScannerWebapp.git",
     },
     {
       id: "pizza-delivery",
@@ -71,7 +71,7 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
       description: "Contributed to building the high-traffic official event website for the college fest, 'INSIGNIA'. Crafted highly responsive grid configurations, user registers, and visual event timelines.",
       tags: ["HTML", "CSS", "JavaScript", "react.js", "Git", "GitHub"],
       image: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=600&h=450",
-      github: "https://github.com/tanusonnad/insignia-fest-site",
+      github: "https://github.com/TanushaSonnad/Insignia_next.git",
     },
   ];
 
@@ -105,11 +105,10 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
               <button
                 key={type}
                 onClick={() => setFilter(type)}
-                className={`px-4 py-2 rounded-none text-xs font-mono uppercase tracking-wider border transition-all ${
-                  filter === type
+                className={`px-4 py-2 rounded-none text-xs font-mono uppercase tracking-wider border transition-all ${filter === type
                     ? "bg-[#FF4D00] border-[#FF4D00] text-white shadow-sm font-bold"
                     : "bg-[#121212] border-[rgba(229,229,229,0.1)] text-stone-400 hover:text-white hover:border-[#FF4D00]"
-                }`}
+                  }`}
               >
                 {type === "all" ? "All Projects" : type === "ai" ? "AI & NLP Tools" : "Web Platforms"}
               </button>
@@ -132,13 +131,12 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
             return (
               <SpotlightCard
                 key={project.id}
-                className={`flex flex-col h-full rounded-none border transition-all duration-300 overflow-hidden relative z-20 ${
-                  hasSkillHighlight
+                className={`flex flex-col h-full rounded-none border transition-all duration-300 overflow-hidden relative z-20 ${hasSkillHighlight
                     ? "border-[#FF4D00] ring-1 ring-[#FF4D00] scale-[1.01]"
                     : selectedSkill
-                    ? "border-[rgba(229,229,229,0.05)] opacity-40 grayscale scale-[0.99]"
-                    : "border-[rgba(229,229,229,0.1)]"
-                }`}
+                      ? "border-[rgba(229,229,229,0.05)] opacity-40 grayscale scale-[0.99]"
+                      : "border-[rgba(229,229,229,0.1)]"
+                  }`}
               >
                 {/* Body Content */}
                 <div className="flex-1 p-6 flex flex-col justify-between space-y-6 relative z-20">
@@ -154,7 +152,7 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
                           [FULL-STACK WEB]
                         </span>
                       )}
-                      
+
                       <div className="flex items-center gap-2 relative z-30">
                         {editingId === project.id ? (
                           <div className="flex items-center gap-1.5 bg-[#1A1A1A] px-2 py-1 border border-[#FF4D00] rounded-none shadow-xl">
@@ -203,7 +201,7 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
                               <Edit className="w-2.5 h-2.5" />
                               <span>Edit URL</span>
                             </button>
-                            
+
                             <a
                               href={githubLinks[project.id] || project.github}
                               target="_blank"
@@ -232,11 +230,10 @@ export default function Projects({ selectedSkill }: ProjectsProps) {
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className={`px-2 py-0.5 rounded-none text-[10px] font-mono border ${
-                            selectedSkill === tag
+                          className={`px-2 py-0.5 rounded-none text-[10px] font-mono border ${selectedSkill === tag
                               ? "bg-[#FF4D00] border-[#FF4D00] text-white font-bold"
                               : "bg-[#1A1A1A] border-[rgba(229,229,229,0.05)] text-stone-300"
-                          }`}
+                            }`}
                         >
                           {tag}
                         </span>
