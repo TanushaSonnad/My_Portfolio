@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Georgia", "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+body {
+  background-color: #0A0A0A;
+  color: #E5E5E5;
+}
+
+/* Custom scrollbar to match the editorial dark aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(229, 229, 229, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF4D00;
+}
+
+/* Editorial Light Theme Overrides */
+.theme-light body {
+  background-color: #FAF9F6;
+  color: #1C1917;
+}
+
+.theme-light .bg-\[\#0A0A0A\] {
+  background-color: #FAF9F6 !important;
+}
+
+.theme-light header {
+  background-color: #FAF9F6 !important;
+}
+
+.theme-light nav {
+  background-color: rgba(250, 249, 246, 0.95) !important;
+  border-color: rgba(28, 25, 23, 0.1) !important;
+}
+
+.theme-light nav .text-\[\#E5E5E5\] {
+  color: #1C1917 !important;
+}
+
+.theme-light nav .text-stone-400 {
+  color: #57534E !important;
+}
+
+.theme-light nav .hover\:text-\[\#E5E5E5\]:hover {
+  color: #1C1917 !important;
+}
+
+.theme-light .text-stone-200 {
+  color: #1C1917 !important;
+}
+
+.theme-light .text-white {
+  color: #1C1917 !important;
+}
+
+.theme-light .text-stone-300 {
+  color: #44403C !important;
+}
+
+.theme-light .text-stone-400 {
+  color: #57534E !important;
+}
+
+.theme-light .text-stone-500 {
+  color: #78716C !important;
+}
+
+.theme-light .bg-\[\#121212\] {
+  background-color: #FFFFFF !important;
+  border-color: rgba(28, 25, 23, 0.12) !important;
+}
+
+.theme-light .bg-\[\#1A1A1A\] {
+  background-color: #F3EFE9 !important;
+  border-color: rgba(28, 25, 23, 0.1) !important;
+}
+
+.theme-light .border-\[rgba\(229\,229\,229\,0\.1\)\] {
+  border-color: rgba(28, 25, 23, 0.1) !important;
+}
+
+.theme-light .border-\[rgba\(229\,229\,229\,0\.15\)\] {
+  border-color: rgba(28, 25, 23, 0.15) !important;
+}
+
+.theme-light .border-\[rgba\(229\,229\,229\,0\.08\)\] {
+  border-color: rgba(28, 25, 23, 0.08) !important;
+}
+
+.theme-light .border-\[rgba\(229\,229\,229\,0\.05\)\] {
+  border-color: rgba(28, 25, 23, 0.05) !important;
+}
+
+.theme-light .hover\:border-white:hover {
+  border-color: #1C1917 !important;
+}
+
+.theme-light .hover\:text-white:hover {
+  color: #1C1917 !important;
+}
+
+.theme-light .hover\:border-\[rgba\(229\,229\,229\,0\.25\)\]:hover {
+  border-color: rgba(28, 25, 23, 0.25) !important;
+}
+
+.theme-light .border-white {
+  border-color: #1C1917 !important;
+}
+
+.theme-light .pointer-events-none .bg-white {
+  background-color: #1C1917 !important;
+}
+
+/* Ensure active orange controls, buttons, and badges retain high contrast white text */
+.theme-light .bg-\[\#FF4D00\],
+.theme-light .bg-\[\#E04000\] {
+  background-color: #FF4D00 !important;
+  color: #FFFFFF !important;
+}
+
+.theme-light .bg-\[\#FF4D00\] *,
+.theme-light .bg-\[\#E04000\] * {
+  color: #FFFFFF !important;
+}
+
+/* Fix inputs & textareas for light mode */
+.theme-light input,
+.theme-light textarea {
+  background-color: #FFFFFF !important;
+  color: #1C1917 !important;
+  border-color: rgba(28, 25, 23, 0.15) !important;
+}
+
+.theme-light input::placeholder,
+.theme-light textarea::placeholder {
+  color: #A8A29E !important;
+}
+
+.theme-light ::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+.theme-light ::-webkit-scrollbar-thumb {
+  background: rgba(28, 25, 23, 0.2);
+}
+
+.theme-light .bg-stone-900 {
+  background-color: #FFFFFF !important;
+  color: #1C1917 !important;
+}
+
+.theme-light .bg-stone-950 {
+  background-color: #EAE5DB !important;
+  color: #1C1917 !important;
+}
+

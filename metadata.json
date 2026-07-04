@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "A professional personal portfolio website showcasing skills, education, projects, achievements, and leadership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
